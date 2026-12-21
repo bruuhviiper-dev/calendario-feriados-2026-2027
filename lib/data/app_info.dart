@@ -2,7 +2,7 @@
 class AppInfo {
   AppInfo._();
 
-  static const developer = 'Phantom Tecnologia';
+  static const developer = 'Beggins Apps';
   static const appName = 'Calendário 2026 2027 Feriados';
   static const packageId = 'com.calendarioferiados.calendario';
 
@@ -11,7 +11,7 @@ class AppInfo {
 
   static const playUrl = 'https://play.google.com/store/apps/details?id=$packageId';
   static const devUrl =
-      'https://play.google.com/store/apps/developer?id=Phantom+Tecnologia';
+      'https://play.google.com/store/apps/developer?id=Beggins+Apps';
   static const shareFooter = '📲 Baixe grátis: $playUrl';
 
   static const List<(String, String)> apps = [
