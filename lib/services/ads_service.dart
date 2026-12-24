@@ -1,4 +1,4 @@
-import 'dart:async';
+﻿import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/widgets.dart';
@@ -190,7 +190,7 @@ class AdsService with WidgetsBindingObserver {
     if (!_supported || adsRemoved || _showingFullScreenAd) return;
     final now = DateTime.now();
     if (_lastAppOpenShown != null &&
-        now.difference(_lastAppOpenShown!) < const Duration(minutes: 4)) {
+        now.difference(_lastAppOpenShown!) < const Duration(minutes: 2)) {
       return;
     }
     // Não emenda app-open logo depois de um intersticial (o resumo dispara
